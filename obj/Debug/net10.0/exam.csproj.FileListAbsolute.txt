@@ -1,0 +1,14 @@
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/bin/Debug/net10.0/exam
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/bin/Debug/net10.0/exam.deps.json
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/bin/Debug/net10.0/exam.runtimeconfig.json
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/bin/Debug/net10.0/exam.dll
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/bin/Debug/net10.0/exam.pdb
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.AssemblyInfoInputs.cache
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.AssemblyInfo.cs
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.csproj.CoreCompileInputs.cache
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.dll
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/refint/exam.dll
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.pdb
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/exam.genruntimeconfig.cache
+/Users/burble/Desktop/Ahmad/C#/week3/exam/exam/obj/Debug/net10.0/ref/exam.dll
